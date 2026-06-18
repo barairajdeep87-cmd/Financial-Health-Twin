@@ -1,0 +1,25 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Python cache and DBs
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+backend/fintwin.db
+
+# Frontend build files
+frontend/dist/
+frontend/dist-ssr/
+
+# IDE/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

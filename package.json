@@ -1,0 +1,14 @@
+{
+  "name": "financial-health-twin",
+  "version": "1.0.0",
+  "description": "FinTwin - AI Financial Core Full-Stack Application",
+  "main": "index.js",
+  "scripts": {
+    "backend": "python -m uvicorn backend.main:app --reload",
+    "frontend": "npm run dev --prefix frontend",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
